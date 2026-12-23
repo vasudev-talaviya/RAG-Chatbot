@@ -1,5 +1,6 @@
 from PDF_Loader import PDF_Loaders
 from Chunks import Text_Splitter
+from embedding import Embedding_Model
 
 # Step - 1 (PDF Loader)
 
@@ -25,3 +26,13 @@ chunks = Text_Splitter(PDF_FILES)
 print("Total Chunks:", len(chunks))
 
 print("=" * 60)
+
+# Step - 3 (Embedding covert)
+
+embedding_model = Embedding_Model()
+
+print("Embedding Model Added Sucessfully")
+
+print("="*60)
+
+# Step - 4 (Vector DB Store)
